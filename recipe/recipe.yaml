@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: module-qc-database-tools
-  version: "2.12.1"
+  version: "2.12.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/module_qc_database_tools-${{ version }}.tar.gz
-  sha256: 535334ca368076d9fea72a7ebfa803b52d285fb4d7fdbe95f39950038abcf65c
+  sha256: 6582f2b6c8a08fec4df9d0abcdd0ab2a3a816c323224e6bd7a63fcd940df0ab4
 
 build:
   number: 0
